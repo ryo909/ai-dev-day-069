@@ -1,0 +1,11 @@
+{
+  "title": "おやつ投票レシート",
+  "archetype": "fun_card_mix",
+  "interaction_model": "editable_snack_votes_to_receipt",
+  "primary_layout": "vote_rows_with_receipt_preview",
+  "result_presentation_style": "ranked_vote_receipt_card",
+  "palette_motif": "投票レシートミント",
+  "main_cta": "おやつ投票で試す",
+  "intro_variant": "snack_vote_receipt",
+  "ui_variant": "receipt"
+}
